@@ -1,8 +1,8 @@
 ## Description
-### The `drawLine()` function draws a line of particles between 2 locations with a specified distance.
+The `drawLine()` function draws a line of particles between 2 locations with a specified distance.
 
 ## Syntax 
-### drawLine(pos1, pos2, particle, distance)
+**drawLine(pos1, pos2, particle, distance)**
 * **pos1**: location
   * The first location of the particle line.
 * **pos2**: location
